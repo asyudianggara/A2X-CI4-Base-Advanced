@@ -1,0 +1,12 @@
+# CodeIgniter 4
+/vendor/
+ /writable/*
+ !/writable/index.html
+.env
+*.log
+.idea/
+.vscode/
+.DS_Store
+/node_modules/
+npm-debug.log
+composer.lock
